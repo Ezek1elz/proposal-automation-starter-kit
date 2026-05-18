@@ -1,0 +1,15 @@
+# Generated proposal output
+Generated Proposals/*
+!Generated Proposals/.gitkeep
+
+# Office temporary lock files
+~$*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and local scratch
+*.log
+*.tmp
